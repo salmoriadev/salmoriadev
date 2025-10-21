@@ -14,7 +14,7 @@ Sou estudante de Sistemas de Informação na UFSC, fascinado pela intersecção 
 
 ## 🛠️ Habilidades & Áreas de Interesse
 
--   **Linguagens:** Python e Java
+-   **Linguagens:** Python, Go e Java
 -   **Áreas de Estudo em Segurança:**
     -   Desenvolvimento Seguro
     -   Segurança de Redes e Sistemas
