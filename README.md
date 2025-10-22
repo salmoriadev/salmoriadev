@@ -45,7 +45,7 @@ Sou estudante de Sistemas de Informação na UFSC, tenho grande interesse pela i
 Aqui estão alguns dos projetos em que trabalhei ou estou trabalhando:
 
 * **Sistema de certificação digital em Go:** Implementação de conceitos de criptografia e aplicação de design patterns em Go.
-    * [Sistema Cripto)](https://github.com/salmoriadev/aprendendo_go/tree/main/cripto)
+    * [Sistema Cripto](https://github.com/salmoriadev/aprendendo_go/tree/main/cripto)
 * **Resolução Set 01 Cryptopals:** Para praticar a linguagem, fiz os exercícios do primeiro set do Cryptopals com aplicações clássicas de codificação e criptografia resolvidas em Go.
     * [Desafios Cryptopals Set 01](https://github.com/salmoriadev/aprendendo_go/tree/main/Cryptopals)
 
